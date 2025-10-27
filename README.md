@@ -1,2 +1,2 @@
-# leetcode-solutions
-My LeetCode solutions and progress
+# 🎯 LeetCode Solutions
+Мои решения задач с LeetCode
